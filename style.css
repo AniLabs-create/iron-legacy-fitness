@@ -1,0 +1,1166 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #000;
+    color: white;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.7),
+            rgba(0,0,0,0.7)
+        ),
+        url("assets/images/gym-bg.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 25px 8%;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.logo span {
+    color: #ff2b2b;
+}
+
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff2b2b;
+}
+
+
+/* JOIN BUTTON */
+.join-btn {
+    text-decoration: none;
+    color: white;
+    background: #ff2b2b;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.join-btn:hover {
+    background: white;
+    color: black;
+    transform: translateY(-3px);
+}
+
+
+/* HERO CONTENT */
+.hero-content {
+    height: 100%;
+    padding: 0 8%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    animation: fadeIn 1.5s ease;
+}
+
+
+.tag {
+    color: #ff2b2b;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+
+.hero-content h1 {
+    font-size: 4.5rem;
+    line-height: 1.1;
+    margin: 15px 0;
+}
+
+
+.description {
+    max-width: 600px;
+    font-size: 1.1rem;
+    color: #ccc;
+}
+
+
+.buttons {
+    margin-top: 35px;
+    display: flex;
+    gap: 20px;
+}
+
+
+.btn {
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+
+.primary {
+    background: #ff2b2b;
+    color: white;
+}
+
+
+.primary:hover {
+    background: white;
+    color: black;
+    transform: translateY(-5px);
+}
+
+
+.secondary {
+    border: 2px solid white;
+    color: white;
+}
+
+
+.secondary:hover {
+    background: white;
+    color: black;
+}
+
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* RESPONSIVE DESIGN */
+@media(max-width: 900px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .description {
+        font-size: 1rem;
+    }
+
+    .join-btn {
+        display: none;
+    }
+
+}
+
+/* Premium entrance animations */
+
+.animate-top {
+    animation: slideDown 1s ease;
+}
+
+.animate-left {
+    animation: slideLeft 1.2s ease;
+}
+
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ABOUT SECTION */
+
+.about {
+    padding: 100px 8%;
+    background: #050505;
+}
+
+
+.section-title {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 60px;
+    font-weight: 800;
+}
+
+
+.section-title span {
+    color: #ff2b2b;
+}
+
+
+/* Cards Layout */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+
+/* Individual Card */
+
+.card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+
+    padding: 40px;
+    border-radius: 20px;
+
+    text-align: center;
+
+    transition: 0.4s;
+}
+
+
+.card i {
+    font-size: 3rem;
+    color: #ff2b2b;
+    margin-bottom: 20px;
+}
+
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+
+.card p {
+    color: #aaa;
+    line-height: 1.6;
+}
+
+
+.card:hover {
+    transform: translateY(-15px);
+
+    box-shadow: 
+    0 0 30px #ff2b2b;
+}
+
+
+/* Mobile */
+
+@media(max-width: 768px) {
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+}
+
+/* STATS SECTION */
+
+.stats {
+
+    padding: 80px 8%;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.85),
+            rgba(0,0,0,0.85)
+        ),
+        url("assets/images/gym-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+
+    text-align: center;
+}
+
+
+.stat-box {
+
+    background: rgba(255,255,255,0.05);
+
+    padding: 40px 20px;
+
+    border-radius: 20px;
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.4s;
+
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+
+.stat-box:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 0 30px #ff2b2b;
+}
+
+
+.stat-box h2 {
+
+    font-size: 3rem;
+
+    color: #ff2b2b;
+
+    margin-bottom: 10px;
+}
+
+
+.stat-box p {
+
+    color: #ddd;
+
+    font-size: 1.1rem;
+
+}
+
+
+/* Responsive */
+
+@media(max-width: 900px) {
+
+    .stats {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media(max-width: 500px) {
+
+    .stats {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+/* ================= PLANS SECTION ================= */
+
+.plans {
+    padding: 120px 8%;
+    background: #050505;
+    text-align: center;
+}
+
+
+/* Plans container */
+
+.plan-container {
+    margin-top: 60px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+
+/* Individual cards */
+
+.plan-card {
+    position: relative;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    border-radius: 25px;
+
+    padding: 50px 35px;
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.4s;
+
+    overflow: hidden;
+}
+
+
+/* Hover effect */
+
+.plan-card:hover {
+    transform: translateY(-15px);
+
+    box-shadow:
+        0 0 35px #ff2b2b;
+}
+
+
+/* Popular plan */
+
+.popular {
+    transform: scale(1.08);
+
+    border: 2px solid #ff2b2b;
+
+    box-shadow:
+        0 0 30px #ff2b2b;
+}
+
+
+/* Keep popular card larger on hover */
+
+.popular:hover {
+    transform: scale(1.08)
+               translateY(-15px);
+}
+
+
+/* Popular badge */
+
+.badge {
+    position: absolute;
+
+    top: 18px;
+    right: -35px;
+
+    background: #ff2b2b;
+
+    color: white;
+
+    padding: 8px 40px;
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    transform: rotate(45deg);
+}
+
+
+/* Plan name */
+
+.plan-card h3 {
+    font-size: 2rem;
+
+    margin-bottom: 25px;
+}
+
+
+/* Price */
+
+.price {
+    font-size: 3rem;
+
+    font-weight: 800;
+
+    color: #ff2b2b;
+
+    margin-bottom: 35px;
+}
+
+
+.price span {
+    font-size: 1rem;
+
+    color: #aaa;
+}
+
+
+/* Features list */
+
+.plan-card ul {
+    list-style: none;
+
+    text-align: left;
+
+    margin-bottom: 35px;
+}
+
+
+.plan-card ul li {
+    margin: 18px 0;
+
+    color: #ddd;
+
+    font-size: 1.05rem;
+}
+
+
+/* Check icon */
+
+.plan-card ul i {
+    color: #ff2b2b;
+
+    margin-right: 10px;
+}
+
+
+/* Button */
+
+.plan-btn {
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: white;
+
+    background: #ff2b2b;
+
+    padding: 14px 35px;
+
+    border-radius: 30px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+
+.plan-btn:hover {
+    background: white;
+
+    color: black;
+
+    transform: translateY(-4px);
+}
+
+
+/* Responsive Design */
+
+@media(max-width: 950px) {
+
+    .plan-container {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .popular {
+
+        transform: scale(1);
+    }
+
+
+    .popular:hover {
+
+        transform: translateY(-15px);
+    }
+
+}
+
+/* ================= TRAINERS SECTION ================= */
+
+.trainers {
+    padding: 120px 8%;
+    background: #000;
+    text-align: center;
+}
+
+
+/* Trainer grid */
+
+.trainer-container {
+    margin-top: 60px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+
+/* Trainer card */
+
+.trainer-card {
+
+    background: rgba(255,255,255,0.05);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    border-radius: 25px;
+
+    padding: 40px 30px;
+
+    transition: 0.4s;
+}
+
+
+/* Hover effect */
+
+.trainer-card:hover {
+
+    transform: translateY(-15px);
+
+    box-shadow: 0 0 35px #ff2b2b;
+}
+
+
+/* Circular image */
+
+.trainer-image {
+
+    width: 110px;
+
+    height: 110px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    background: #111;
+
+    border: 3px solid #ff2b2b;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 25px;
+}
+
+
+/* User icon */
+
+.trainer-image i {
+
+    font-size: 3rem;
+
+    color: #ff2b2b;
+}
+
+
+/* Name */
+
+.trainer-card h3 {
+
+    font-size: 1.6rem;
+
+    margin-bottom: 10px;
+}
+
+
+/* Speciality */
+
+.speciality {
+
+    color: #ff2b2b;
+
+    font-weight: 600;
+
+    margin-bottom: 15px;
+}
+
+
+/* Description */
+
+.trainer-card p {
+
+    color: #ccc;
+
+    line-height: 1.6;
+}
+
+
+/* Responsive */
+
+@media(max-width: 900px) {
+
+    .trainer-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+/* ================= CONTACT SECTION ================= */
+
+.contact {
+
+    padding: 120px 8%;
+
+    background: #050505;
+
+    text-align: center;
+}
+
+
+/* Contact cards */
+
+.contact-container {
+
+    margin-top: 60px;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+}
+
+
+.contact-card {
+
+    background: rgba(255,255,255,0.05);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    border-radius: 20px;
+
+    padding: 35px;
+
+    transition: 0.4s;
+}
+
+
+.contact-card:hover {
+
+    transform: translateY(-12px);
+
+    box-shadow: 0 0 30px #ff2b2b;
+}
+
+
+.contact-card i {
+
+    font-size: 2.5rem;
+
+    color: #ff2b2b;
+
+    margin-bottom: 15px;
+}
+
+
+.contact-card p {
+
+    color: #ccc;
+}
+
+
+
+/* Contact form */
+
+.contact-form {
+
+    margin-top: 70px;
+
+    max-width: 700px;
+
+    margin-inline: auto;
+}
+
+
+.contact-form h3 {
+
+    margin-bottom: 25px;
+
+    font-size: 2rem;
+}
+
+
+.contact-form input,
+.contact-form textarea {
+
+    width: 100%;
+
+    background: #111;
+
+    color: white;
+
+    border: 1px solid #333;
+
+    padding: 15px 20px;
+
+    margin-bottom: 20px;
+
+    border-radius: 15px;
+
+    font-family: inherit;
+}
+
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+
+    outline: none;
+
+    border-color: #ff2b2b;
+
+    box-shadow: 0 0 15px #ff2b2b;
+}
+
+
+.contact-form button {
+
+    background: #ff2b2b;
+
+    color: white;
+
+    border: none;
+
+    padding: 15px 35px;
+
+    border-radius: 30px;
+
+    font-size: 1rem;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.contact-form button:hover {
+
+    background: white;
+
+    color: black;
+
+    transform: translateY(-5px);
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+
+    background: black;
+
+    padding: 40px 8%;
+
+    text-align: center;
+
+    border-top: 1px solid #222;
+}
+
+
+footer h2 {
+
+    font-size: 2rem;
+
+    font-weight: 800;
+}
+
+
+footer span {
+
+    color: #ff2b2b;
+}
+
+
+footer p {
+
+    color: #aaa;
+
+    margin: 15px 0;
+}
+
+
+/* Social icons */
+
+.socials i {
+
+    font-size: 1.5rem;
+
+    margin: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.socials i:hover {
+
+    color: #ff2b2b;
+
+    transform: translateY(-5px);
+}
+
+
+
+/* Responsive */
+
+@media(max-width: 900px) {
+
+    .contact-container {
+
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ===============================
+   SCROLL REVEAL EFFECT
+=============================== */
+
+
+.about,
+.stats,
+.plans,
+.trainers,
+.contact {
+
+    opacity: 0;
+
+    transform: translateY(80px);
+
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+}
+
+
+.show {
+
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+/* Smooth navbar transition */
+
+.navbar {
+
+    transition:
+        background 0.4s ease;
+}
+
+
+/* Make buttons more premium */
+
+.btn,
+.join-btn,
+.plan-btn,
+.contact-form button {
+
+    box-shadow:
+        0 0 20px rgba(255,43,43,0.3);
+}
+
+
+/* Smooth card animation */
+
+.card,
+.plan-card,
+.trainer-card,
+.contact-card {
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+
+/* Better scrolling */
+
+html {
+
+    scroll-behavior: smooth;
+}
+
+
+/* ================= DEVELOPER FOOTER ================= */
+
+.developer-footer {
+
+    background: #000;
+
+    padding: 70px 8%;
+
+    text-align: center;
+
+    border-top: 1px solid #222;
+}
+
+
+.developer-profile img {
+
+    width: 150px;
+
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 4px solid #ff2b2b;
+
+    box-shadow:
+        0 0 25px #ff2b2b;
+
+    transition: 0.4s;
+}
+
+
+.developer-profile img:hover {
+
+    transform: scale(1.08);
+
+    box-shadow:
+        0 0 40px #ff2b2b;
+}
+
+
+.developer-profile h2 {
+
+    margin-top: 25px;
+
+    font-size: 2rem;
+
+    font-weight: 700;
+
+}
+
+
+.developer-profile span {
+
+    color: #ff2b2b;
+
+}
+
+
+.role {
+
+    color: #aaa;
+
+    margin: 12px 0 25px;
+
+    font-size: 1.1rem;
+
+}
+
+
+.instagram {
+
+    display: inline-block;
+
+    color: white;
+
+    text-decoration: none;
+
+    background: rgba(255,255,255,0.08);
+
+    padding: 12px 28px;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+
+}
+
+
+.instagram i {
+
+    color: #ff2b2b;
+
+    margin-right: 8px;
+
+}
+
+
+.instagram:hover {
+
+    background: #ff2b2b;
+
+    transform: translateY(-5px);
+
+}
+
+
+.instagram:hover i {
+
+    color: white;
+
+}
+
+
+.credit {
+
+    margin-top: 30px;
+
+    color: #777;
+
+    font-size: 0.95rem;
+
+}
